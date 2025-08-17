@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+feedsense.egg-info/PKG-INFO
+feedsense.egg-info/SOURCES.txt
+feedsense.egg-info/dependency_links.txt
+feedsense.egg-info/entry_points.txt
+feedsense.egg-info/requires.txt
+feedsense.egg-info/top_level.txt
+tests/test_classify.py
+tests/test_rank.py
+tests/test_ttl.py

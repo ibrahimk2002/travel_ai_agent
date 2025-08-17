@@ -1,0 +1,2 @@
+[console_scripts]
+feedsense = feedsense.cli.main:app
